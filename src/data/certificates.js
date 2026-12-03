@@ -2,7 +2,7 @@ export const CERTIFICATES = [
   {
     certificateNumber: '8135888',
     fullName: 'Adnan Haider',
-    courseName: 'Level 3 Award in Environmental Management',
+    courseName: 'Level 2 Award in Environmental Management',
     date: '12-03-2019',
     atp: 'HSE Academy Pvt Ltd.',
   },
